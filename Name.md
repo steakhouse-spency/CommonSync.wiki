@@ -1,1 +1,0 @@
-**CommonSync**: Collaboration Platform that allows individuals with certain interests and skills to connect and work!
