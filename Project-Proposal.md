@@ -48,7 +48,6 @@ Google firebase authentication will be used for user login ([Visit Firebase Auth
 Firebase Authentication aims to make building secure authentication systems easy, while improving the sign-in and onboarding experience for end users. It provides an end-to-end identity solution, supporting email and password accounts, phone auth, and Google, Twitter, Facebook, and GitHub login, and more.
 
 ![](https://github.com/SpencerOrtegaTW/CommonSync/blob/master/images/tech-setup.png)
-
 # Dependecies and Risks
 We are currently exploring google firebase so we can use it for authentication and to store user credentials. As of now no one has experience using this technology so it will take time to learn about it. Also we have started playing around with node.js but there will still be some more learning to do. We rely heavily on heroku to deploy our web app so we have a dependency on them.
 
