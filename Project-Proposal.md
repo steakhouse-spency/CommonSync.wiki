@@ -47,8 +47,9 @@ We will be using firebase to handle user credentials and information. The fire b
 - **User Login**:
 Google firebase authentication will be used for user login ([Visit Firebase Authentication](https://firebase.google.com/products/auth/)).
 Firebase Authentication aims to make building secure authentication systems easy, while improving the sign-in and onboarding experience for end users. It provides an end-to-end identity solution, supporting email and password accounts, phone auth, and Google, Twitter, Facebook, and GitHub login, and more.
+![yee](images/tech-setup.png)
 
-[[images/tech_setup.png]]
+[[images/tech-setup.png]]
 
 # Dependecies and Risks
 
