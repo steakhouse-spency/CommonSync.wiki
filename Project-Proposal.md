@@ -29,7 +29,7 @@ The aim is to have a minimum viable product that will be used as a collaboration
 - Will also be able to display what he/she can bring to the table to help others in his/her immediate network. This will also be used to match users.
 
 # Motivation
-
+The world is filled of unfinished projects, with concepts ranging from Art to Technology and everything inbetween. A helping hand can be the ultimate factor in the finalization of these tangible ideas, which can be seen by the efforts of Crowdsourcing. We are creating the Common Sync Collaborative platform to offer an innovative environment to work on these projects with other like minded individuals locally and/or remotely.
 # Approach and Technologies
 
 # Dependecies and Risks
