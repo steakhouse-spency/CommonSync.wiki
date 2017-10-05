@@ -53,7 +53,10 @@ We are currently exploring google firebase so we can use it for authentication a
 
 # Milestones
 ### Milestone 1
-### Milestone 2
-### Milestone 3
+At the end of week 1, we plan to have a solid understanding of the the tools that we will be using in the course of this project. We will also have begun connecting our technology stack.
 
-# User Stories
+### Milestone 2
+By the second milestone we will have the user login implemented on top of Firebase, will be able to navigate between pages, and begin developing an algorithm to link users based on common interests. 
+
+### Milestone 3
+For the last milestone we aim finish up the final touches on the Common Sync web app. This milestone will mainly include debugging/testing of our software and making the user interface presentable for deployment. 
