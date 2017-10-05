@@ -53,7 +53,7 @@ We are currently exploring google firebase so we can use it for authentication a
 
 # Milestones
 ### Milestone 1
-At the end of week 1, we plan to have a solid understanding of the the tools that we will be using in the course of this project. We will also have begun connecting our technology stack.
+At the end of milestone 1, we plan to have a solid understanding of the the tools that we will be using in the course of this project. We will also have begun connecting our technology stack.
 
 ### Milestone 2
 By the second milestone we will have the user login implemented on top of Firebase, will be able to navigate between pages, and begin developing an algorithm to link users based on common interests. 
