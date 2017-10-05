@@ -17,7 +17,7 @@
 - **Alex Rodriguez**, Chief System Engineer
 	- Email: alerodriguez@csumb.edu
 	- Github: https://github.com/alerodriguezz
-	- Slack: @alerodrigue
+	- Slack: @alerodriguez
 
 # Deliverables
 The aim is to have a minimum viable product that will be used as a collaboration platform. The user will be able to create a profile and use core features such as:
