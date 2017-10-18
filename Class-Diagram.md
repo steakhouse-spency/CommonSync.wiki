@@ -1,1 +1,1 @@
-.
+![](https://github.com/SpencerOrtegaTW/CommonSync/blob/master/images/CommonSync.png)
