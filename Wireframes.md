@@ -1,1 +1,8 @@
-.
+![](https://github.com/SpencerOrtegaTW/CommonSync/blob/master/images/diagrams/landing_wireframe.png)
+![](https://github.com/SpencerOrtegaTW/CommonSync/blob/master/images/diagrams/login_wireframe.png)
+![](https://github.com/SpencerOrtegaTW/CommonSync/blob/master/images/diagrams/signup_wireframe.png)
+![](https://github.com/SpencerOrtegaTW/CommonSync/blob/master/images/diagrams/settings1_wireframe.png)
+![](https://github.com/SpencerOrtegaTW/CommonSync/blob/master/images/diagrams/settings2_wireframe.png)
+![](https://github.com/SpencerOrtegaTW/CommonSync/blob/master/images/diagrams/connect1_wireframe.png)
+![](https://github.com/SpencerOrtegaTW/CommonSync/blob/master/images/diagrams/connect2_wireframe.png)
+![](https://github.com/SpencerOrtegaTW/CommonSync/blob/master/images/diagrams/connect3_wireframe.png)
