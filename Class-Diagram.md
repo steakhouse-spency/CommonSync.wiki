@@ -1,1 +1,1 @@
-![](https://github.com/SpencerOrtegaTW/CommonSync/blob/master/images/tech-setup.png)
+![](https://github.com/SpencerOrtegaTW/CommonSync/blob/master/images/diagrams/class_diagram.png)
